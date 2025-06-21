@@ -1,0 +1,100 @@
+name: sosunhas
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+  # Firebase core
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  firebase_messaging: ^15.0.0
+  firebase_storage: ^12.0.0
+
+  # Permissões
+  permission_handler: ^11.3.1
+
+  # Gravação de áudio
+  flutter_sound: ^9.2.13
+
+  # Armazenamento
+  path_provider: ^2.1.3
+
+
+  # Gerenciamento de estado
+  flutter_bloc: ^8.1.0
+  equatable: ^2.0.5
+
+  # Rotas
+  go_router: ^14.0.0
+
+  # Injeção de dependências
+  get_it: ^7.7.0
+  injectable: ^2.4.1
+
+  # Geolocalização
+  geolocator: ^11.0.0
+
+  # Outras libs úteis
+  http: ^1.2.1
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  flutter_svg: ^2.2.0
+  image_picker: ^1.1.2
+  webview_flutter: ^4.7.0
+  webview_flutter_android: ^4.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  injectable_generator: ^2.4.1
+  build_runner: ^2.4.8
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/svg/sinal_woman_panic.svg
+    - assets/images/homepage.png
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: Pacifico
+      fonts:
+        - asset: assets/fonts/Pacifico/Pacifico-Regular.ttf
+        
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
