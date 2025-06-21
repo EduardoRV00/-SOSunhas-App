@@ -93,47 +93,47 @@ lib/
 ```
 
 ## Principais Funcionalidades
-- Login seguro (email/senha, cadastro validado, redefinição de senha)
+- **Login seguro **(email/senha, cadastro validado, redefinição de senha)
 
-- Cadastro detalhado
+- **Cadastro detalhado**
   Nome, foto de perfil, data de nascimento, CPF, cidade/região administrativa, endereço, palavras-chave de emergência e contato de emergência.
 
-- Home com app bar personalizada
+- **Home com app bar personalizada**
   Saudação, estado da usuária, ícones de perfil e notificações.
 
 - Botão de Pânico
 
- - Grava áudio na hora
+    - Grava áudio na hora
 
- - Salva localização e timestamp
+    - Salva localização e timestamp
 
- - Exibe animação de “gravando...”
+    - Exibe animação de “gravando...”
 
- - Dispara alerta (webhook) ao contato de emergência cadastrado
+    - Dispara alerta (webhook) ao contato de emergência cadastrado
 
- - Salva registro no Firestore
+    - Salva registro no Firestore
 
 - Chat seguro com IA (GPT-4 mini via n8n)
 
- - Fluxo todo orquestrado no n8n (envio/recebimento, contexto por UUID, respostas personalizadas)
+    - Fluxo todo orquestrado no n8n (envio/recebimento, contexto por UUID, respostas personalizadas)
 
- - Histórico local e no backend
+    - Histórico local e no backend
 
 - Histórico de Chamados
 
- - Lista todas as ativações do botão de pânico, coordenadas e telefone de emergência
+    - Lista todas as ativações do botão de pânico, coordenadas e telefone de emergência
 
 - Tela de Contatos de Apoio
 
- - Informações de núcleos jurídicos e Defensoria Pública, com telefone, endereço, email e horários
+    - Informações de núcleos jurídicos e Defensoria Pública, com telefone, endereço, email e horários
 
 - Integração com WhatsApp
 
- - Alertas automáticos e interações via Evolution API
+    - Alertas automáticos e interações via Evolution API
 
 - Notificações internas
 
- - Visualização das mensagens do sistema, via push ou nativas
+    - Visualização das mensagens do sistema, via push ou nativas
 
 ## Arquitetura da IA e Infraestrutura
 
@@ -266,9 +266,6 @@ flutter run
 
 - Pronto para evoluir: Dashboard, GeoJSON, IA preditiva e muito mais
 
-
-*Projeto desenvolvido no Hackathon Campus Party BR 2024 – Desafio Mulher Mais Segura.*
-
 ## Autores do projeto:
 
 - Eduardo Rocha Vargas
@@ -276,3 +273,9 @@ flutter run
 - Danielle de Paula
 - Gabriel Trois
 - Shaka Nken
+
+---
+
+*Projeto desenvolvido no Hackathon Campus Party BR 2024 – Desafio Mulher Mais Segura.*
+
+---
