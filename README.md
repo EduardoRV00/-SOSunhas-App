@@ -93,7 +93,8 @@ lib/
 ```
 
 ## Principais Funcionalidades
-- **Login seguro **(email/senha, cadastro validado, redefinição de senha)
+- **Login seguro ** 
+  (email/senha, cadastro validado, redefinição de senha)
 
 - **Cadastro detalhado**
   (Nome, foto de perfil, data de nascimento, CPF, cidade/região administrativa, endereço, palavras-chave de emergência e contato de emergência.)
