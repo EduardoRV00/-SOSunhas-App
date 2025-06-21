@@ -156,16 +156,18 @@ lib/
 ## Imagens do App e Prints do Sistema
 
 📱 **Exemplos de telas do app**
-
+![Tela de login](assets/images/imagem5.png)
+![Tela de cadastro](assets/images/imagem6.png)
+![Tela do botão de emergência](assets/images/imagem7.png)
+![Tela de chat](assets/images/imagem8.png)
+![Tela de historico](assets/images/imagem9.png)
+![Tela de perfil](assets/images/imagem10.png)
 
 🖥️ **Prints dos serviços**
-- "Dashboard VPS Hetzner"
-
-- "Containers no Portainer"
-
-- "Fluxo do n8n"
-
-- "Banco de dados no pgAdmin"
+![Dashboard VPS Hetzner](assets/images/imagem1.png)
+![Containers no Portainer](assets/images/imagem2.png)
+![Fluxo do n8n](assets/images/imagem3.png)
+![Banco de dados no pgAdmin](assets/images/imagem4.png)
 
 ---
 
