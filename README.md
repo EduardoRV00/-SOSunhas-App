@@ -69,13 +69,13 @@ flowchart TD
 ## Gerenciamento de Estado, Rotas e DI
 
 - **Gerenciamento de estado:**
-flutter_bloc para autenticação, chat, cadastro, histórico e lógica de UI.
+*flutter_bloc para autenticação, chat, cadastro, histórico e lógica de UI.*
 
 - **Rotas:**
-go_router com navegação declarativa, rotas protegidas por autenticação, navegação modular.
+*go_router com navegação declarativa, rotas protegidas por autenticação, navegação modular.*
 
 - **Injeção de Dependências:**
-get_it + injectable para prover serviços, repositórios e cubits de forma desacoplada.
+*get_it + injectable para prover serviços, repositórios e cubits de forma desacoplada.*
 
 - **Pastas principais:**
 
@@ -96,10 +96,10 @@ lib/
 - **Login seguro **(email/senha, cadastro validado, redefinição de senha)
 
 - **Cadastro detalhado**
-  Nome, foto de perfil, data de nascimento, CPF, cidade/região administrativa, endereço, palavras-chave de emergência e contato de emergência.
+  (Nome, foto de perfil, data de nascimento, CPF, cidade/região administrativa, endereço, palavras-chave de emergência e contato de emergência.)
 
 - **Home com app bar personalizada**
-  Saudação, estado da usuária, ícones de perfil e notificações.
+  (Saudação, estado da usuária, ícones de perfil e notificações.)
 
 - Botão de Pânico
 
@@ -137,20 +137,19 @@ lib/
 
 ## Arquitetura da IA e Infraestrutura
 
-**Detalhes técnicos conforme desenvolvido**
-(Baseado no seu arquivo readmeIA.txt, adaptado para markdown):
+**Detalhes técnicos conforme desenvolvido:**
 
 - Infraestrutura
- - VPS Hetzner (Cloud) com Docker, Portainer para gerenciar containers do n8n, Redis, PostgreSQL, Evolution API e IA.
+    - VPS Hetzner (Cloud) com Docker, Portainer para gerenciar containers do n8n, Redis, PostgreSQL, Evolution API e IA.
 - n8n (Self-hosted)
- - Orquestra cadastro, chat, alertas e integra todos os sistemas via Webhooks.
- - Fluxo: Recebe mensagem > IA classifica perfil de risco > Orienta usuária ou dispara alerta.
+    - Orquestra cadastro, chat, alertas e integra todos os sistemas via Webhooks.
+    - Fluxo: Recebe mensagem > IA classifica perfil de risco > Orienta usuária ou dispara alerta.
 - Redis
- - Buffer intermediário de mensagens e controle de estado.
+    - Buffer intermediário de mensagens e controle de estado.
 - PostgreSQL
- - Registra dados cadastrais, históricos de interação, alertas.
+    - Registra dados cadastrais, históricos de interação, alertas.
 - WhatsApp Evolution API
- - Comunicação rápida e “humana”, disparo de alertas e resposta automatizada em situações críticas.
+    - Comunicação rápida e “humana”, disparo de alertas e resposta automatizada em situações críticas.
 
 
 ## Imagens do App e Prints do Sistema
