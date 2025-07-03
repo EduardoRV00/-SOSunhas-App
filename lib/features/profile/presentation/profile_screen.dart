@@ -1,9 +1,11 @@
 import 'dart:io';
 
+import 'package:firebase_storage/firebase_storage.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:sosunhas/core/widgets/loading_dialog.dart';
 
 class ProfileScreen extends StatefulWidget {
   const ProfileScreen({super.key});
@@ -53,7 +55,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       setState(() {
         _docId = user.uid;
         _nameController.text = data['name'] ?? '';
-        _birthController.text = data['birth'] ?? '';
+        _birthController.text = data['birthDate'] ?? '';
         _emailController.text = user.email ?? '';
         _cityController.text = data['city'] ?? '';
         _phoneController.text = data['phone'] ?? '';
@@ -74,27 +76,24 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
   Future<void> _saveProfile() async {
     if (_docId == null) return;
-    setState(() => _loading = true);
+    showCustomLoadingDialog(context);
 
-    // Se for subir a imagem para o Firebase Storage, faça aqui!
-    // Por agora salva só local/file path (MVP)
+    String? newProfileImageUrl = _profileImageUrl;
+    if (_profileImage != null) {
+      newProfileImageUrl = await _uploadProfileImage(_docId!);
+    }
 
     await FirebaseFirestore.instance.collection('users').doc(_docId).update({
-      'name': _nameController.text.trim(),
-      'birth': _birthController.text.trim(),
-      'city': _cityController.text.trim(),
-      'phone': _phoneController.text.trim(),
-      'cpf': _cpfController.text.trim(),
-      'address': _addressController.text.trim(),
-      'emergencyKeyword1': _keywordController1.text.trim(),
-      'emergencyKeyword2': _keywordController2.text.trim(),
-      'emergencyContact': _contactController.text.trim(),
-      // 'profileImageUrl': ..., // Se usar URL da imagem, salve aqui!
+      // ...seus campos...
+      'profileImageUrl': newProfileImageUrl,
     });
+
+    closeCustomLoadingDialog(context);
 
     setState(() {
       _editing = false;
       _loading = false;
+      _profileImageUrl = newProfileImageUrl;
     });
 
     ScaffoldMessenger.of(context).showSnackBar(
@@ -124,6 +123,13 @@ class _ProfileScreenState extends State<ProfileScreen> {
       _birthController.text =
           "${picked.day.toString().padLeft(2, '0')}/${picked.month.toString().padLeft(2, '0')}/${picked.year}";
     }
+  }
+
+  Future<String?> _uploadProfileImage(String uid) async {
+    if (_profileImage == null) return _profileImageUrl;
+    final ref = FirebaseStorage.instance.ref().child('profile_images/$uid.jpg');
+    await ref.putFile(_profileImage!);
+    return await ref.getDownloadURL();
   }
 
   @override

@@ -6,4 +6,5 @@ class AppRemoteConfigService {
   static String get n8nUrlInfo => _instance.getString('n8nUrlInfo');
   static String get n8nUrlCampusia => _instance.getString('n8nUrlCampusia');
   static String get emergencyTriggerUrl => _instance.getString('emergencyTriggerUrl');
+  static String get n8nLimpaUrl => _instance.getString('n8nLimpaUrl');
 }
