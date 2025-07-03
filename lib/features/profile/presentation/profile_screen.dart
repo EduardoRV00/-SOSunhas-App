@@ -84,7 +84,16 @@ class _ProfileScreenState extends State<ProfileScreen> {
     }
 
     await FirebaseFirestore.instance.collection('users').doc(_docId).update({
-      // ...seus campos...
+      'name': _nameController.text.trim(),
+      'birthDate': _birthController.text.trim(),
+      'email': _emailController.text.trim(),
+      'city': _cityController.text.trim(),
+      'phone': _phoneController.text.trim(),
+      'cpf': _cpfController.text.trim(),
+      'address': _addressController.text.trim(),
+      'emergencyKeyword1': _keywordController1.text.trim(),
+      'emergencyKeyword2': _keywordController2.text.trim(),
+      'emergencyContact': _contactController.text.trim(),
       'profileImageUrl': newProfileImageUrl,
     });
 
