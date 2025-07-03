@@ -270,11 +270,11 @@ flutter run
 
 ## Autores do projeto:
 
-- Eduardo Rocha Vargas
-- Josane
-- Danielle de Paula
-- Gabriel Trois
-- Shaka Nken
+- Eduardo Rocha Vargas (DEV and Business and UI/UX)
+- Josane (Business)
+- Danielle de Paula (UI/UX)
+- Gabriel Trois (Dev IA/chatbot and Business)
+- Shaka Nken (Marketing)
 
 ---
 
